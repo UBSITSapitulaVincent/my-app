@@ -13,8 +13,21 @@ private registry = signal([
     { name: 'Misty',
       team: ['Starmy', 'Psyduck', 'Gyarados'],
       items: ['Mystic Water', 'None', 'Gyaradosite']
+    },
+    { name: 'Brock',
+      team: ['Steelix', 'Geodude', 'Crobat'],
+      items: ['Steelixite', 'Hard Stone', 'None']
+    },
+
+    { name: 'Cynthia',
+      team: ['Garchomp', 'Milotic', 'Lucario'],
+      items: ['Garchompite', 'Leftovers', 'Lucarionite']
+    },
+
+    { name: 'Red',
+      team: ['Snorlax', 'Lapras', 'Blastoise'],
+      items: ['Sitrus Berry', 'Never-Melt Ice', 'Blastoisinite']
     }
-    //Add 5 more trainers
   ]);
   // Expose signal as read only
   trainers = this.registry.asReadonly();
